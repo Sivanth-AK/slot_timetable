@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Train Ticket Reservation</title>
+
+    <style>
+
+        body{
+            background-color: #e6e6e6;
+            font-family: Georgia;
+        }
+
+        .container{
+            background-color: lightgray;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 8px 8px 15px black;
+        }
+
+        h1{
+            text-align: center;
+            color: blue;
+        }
+
+        hr{
+            border: 1px solid red;
+        }
+
+        h2{
+            text-align: center;
+            color: blue;
+        }
+
+        label{
+            color: darkblue;
+            font-weight: bold;
+        }
+
+        .row{
+            margin: 20px 0;
+        }
+
+        input, select{
+            padding: 5px;
+            font-size: 18px;
+        }
+
+        .btn{
+            background-color: pink;
+            cursor: pointer;
+        }
+
+        .center{
+            text-align: center;
+        }
+
+        .star{
+            color: red;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Train Ticket Reservation</h1>
+
+        <hr><br>
+
+        <h2>Your Name (Reg. No.)</h2>
+
+        <div class="row">
+            <label>From Station<span class="star">*</span> :</label>
+
+            <select>
+                <option>Select Departure Station</option>
+                <option>Chennai</option>
+                <option>Madurai</option>
+                <option>Coimbatore</option>
+                <option>Trichy</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>To Station<span class="star">*</span> :</label>
+
+            <select>
+                <option>Select Arrival Station</option>
+                <option>Bangalore</option>
+                <option>Hyderabad</option>
+                <option>Delhi</option>
+                <option>Mumbai</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Travel Date<span class="star">*</span> :</label>
+
+            <input type="date">
+        </div>
+
+        <h2>Passenger Details</h2>
+
+        <hr>
+
+        <div class="row">
+            <label>Name<span class="star">*</span> :</label>
+
+            <input type="text" placeholder="Enter your Name">
+        </div>
+
+        <div class="row">
+            <label>Age<span class="star">*</span> :</label>
+
+            <input type="number">
+        </div>
+
+        <div class="row">
+            <label>Gender<span class="star">*</span> :</label>
+
+            <input type="radio" name="gender"> Male
+
+            <input type="radio" name="gender"> Female
+
+            <input type="radio" name="gender"> Transgender
+        </div>
+
+        <div class="row">
+            <label>Berth Preference :</label>
+
+            <select>
+                <option>--Select--</option>
+                <option>Lower</option>
+                <option>Middle</option>
+                <option>Upper</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Meal Preference :</label>
+
+            <select>
+                <option>--Select--</option>
+                <option>Veg</option>
+                <option>Non-Veg</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Class<span class="star">*</span> :</label>
+
+            <select>
+                <option>Sleeper</option>
+                <option>AC</option>
+                <option>First Class</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Number of Seats<span class="star">*</span> :</label>
+
+            <select>
+                <option>1</option>
+                <option>2</option>
+                <option>3</option>
+                <option>4</option>
+            </select>
+        </div>
+
+        <div class="row">
+            <label>Mobile Number<span class="star">*</span> :</label>
+
+            <input type="tel" placeholder="Enter Your Phone Number">
+        </div>
+
+        <div class="row">
+            <label>E-mail Address<span class="star">*</span> :</label>
+
+            <input type="email" placeholder="Enter Your Email Address">
+        </div>
+
+        <div class="center">
+
+            <button class="btn">Book Ticket</button>
+
+            <button class="btn">Clear All</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
